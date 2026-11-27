@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A kinetic typography hero with split-letter reveals, animated gradient text, and scroll-driven motion.">
+  <meta name="author" content="MetaSkillGroup">
+  <meta name="theme-color" content="#f4f1eb">
+  <title>Move With Meaning — Kinetic Typography</title>
+
+  <!-- Required Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Form and Motion home">
+          <span class="wordmark-mark" aria-hidden="true">F</span>
+          <span>FORM &amp; MOTION</span>
+        </a>
+        <span class="topbar-note">INDEPENDENT CREATIVE STUDIO <span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</span>
+      </header>
+
+      <div class="hero-content">
+        <p class="eyebrow reveal-up"><span class="eyebrow-line"></span> IDEAS IN MOTION / EST. 2026</p>
+
+        <h1 id="hero-title" class="hero-title" aria-label="Make room for what moves you">
+          <span class="title-line line-one" aria-hidden="true">MAKE ROOM</span>
+          <span class="title-line line-two gradient-line" aria-hidden="true">FOR WHAT</span>
+          <span class="title-line line-three" aria-hidden="true">MOVES YOU<span class="title-period">.</span></span>
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-description reveal-up">
+            We turn bold thinking into meaningful experiences.
+            Strategy, design, and digital craft for what comes next.
+          </p>
+          <a class="round-link reveal-up" href="#manifesto" aria-label="Scroll down to discover more">
+            <svg viewBox="0 0 120 120" class="rotating-type" aria-hidden="true">
+              <defs>
+                <path id="circlePath" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"></path>
+              </defs>
+              <text>
+                <textPath href="#circlePath">SCROLL DOWN • SCROLL DOWN • </textPath>
+              </text>
+            </svg>
+            <span class="round-link-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-index" aria-hidden="true">
+        <span>01 / 03</span>
+        <span>SCROLL TO EXPLORE</span>
+      </div>
+    </section>
+
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-top">
+        <span class="section-kicker">A LITTLE LESS ORDINARY</span>
+        <span class="section-number">[ 01 — THE MINDSET ]</span>
+      </div>
+      <p class="manifesto-copy" aria-label="The best ideas don't sit still. They challenge the expected, create a feeling, and move things forward.">
+        <span class="manifesto-line">THE BEST IDEAS</span>
+        <span class="manifesto-line accent-words">DON'T SIT STILL.</span>
+        <span class="manifesto-line">THEY MAKE YOU</span>
+        <span class="manifesto-line">FEEL <em>SOMETHING.</em></span>
+      </p>
+      <div class="manifesto-footer">
+        <span>THINK BIG. MAKE IT MATTER.</span>
+        <span>SCROLL-LED / LETTER-BY-LETTER / ALWAYS IN MOTION</span>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+      <h2>MAKE<br><span>IT MOVE.</span></h2>
+      <a class="contact-link" href="mailto:hello@example.com">LET'S MAKE SOMETHING <span aria-hidden="true">↗</span></a>
+      <footer class="site-footer">
+        <span>© 2026 FORM &amp; MOTION</span>
+        <span>BUILT TO MOVE YOU.</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
